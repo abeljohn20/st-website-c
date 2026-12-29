@@ -5,3 +5,5 @@
 /* the picture runs behind the text, so the text is darker than elsewhere */
 .hero.ho-2 h1 span{color:#5C5C5C}
 .hero.ho-2 .hero-sub{color:var(--ink)}
+/* on wide screens the frame lines are hidden down the hero (to --bend, set by dots-hero.js): the inside lane of dots stands in for them */
+@media (min-width:1280px){.hero.ho-2>.frame{border-image:linear-gradient(to bottom,transparent var(--bend,0px),var(--line) var(--bend,0px)) 1}}
