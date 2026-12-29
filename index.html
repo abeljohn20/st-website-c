@@ -9,8 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@600&amp;family=Geist+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="b.css">
-<link rel="preload" as="image" href="assets/hero-runner.png">
-<link rel="stylesheet" href="a-hero.css">
+<link rel="stylesheet" href="dots-hero.css">
 </head>
 <body>
 <!-- Version B (2026-12-28): the same copy and sections as site-home, in a plainer B2B SaaS layout. -->
@@ -40,9 +39,9 @@
 </header>
 
 <main id="top">
-<!-- 01 Hero: version C's layout (headline, prompt, product window); behind it version A's runner photo seen through glass bands (refract.js, a-hero.css) -->
-<section class="hero">
-<div class="hero-bg hero-photo" aria-hidden="true"><canvas class="hero-fx" data-refract></canvas></div>
+<!-- 01 Hero: headline, prompt box, then the product window (scripted chat, demo.js). Behind all of it, filling the first screen: version A's hero photo (the runner in the stadium), drawn live as halftone dots (stadium.js, stadium-map.js) -->
+<section class="hero ho-2">
+<div class="hero-bg" aria-hidden="true"></div>
 <div class="frame">
 <h1>Revenue Agents <span>For Every Rep</span></h1>
 <p class="hero-sub">Stamina is the platform that fills your pipeline, moves deals forward, and empowers sustainable growth across all cycles.</p>
@@ -216,7 +215,8 @@
 </footer>
 <script src="b.js" defer></script>
 <script src="demo.js" defer></script>
-<script src="refract.js" defer></script>
-<script src="d.js" defer></script>
+<script src="stadium-map.js" defer></script>
+<script src="dots-hero.js" defer></script>
+<script src="prompt.js" defer></script>
 </body>
 </html>

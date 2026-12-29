@@ -1,0 +1,7 @@
+/* The dots hero (dots-hero.js draws it into .hero-bg). */
+.ho-canvas{position:absolute;left:0;top:0}
+@media (prefers-reduced-motion:no-preference){.ho-fade{animation:hoFade 1s ease both}}
+@keyframes hoFade{from{opacity:0}}
+/* the picture runs behind the text, so the text is darker than elsewhere */
+.hero.ho-2 h1 span{color:#5C5C5C}
+.hero.ho-2 .hero-sub{color:var(--ink)}
